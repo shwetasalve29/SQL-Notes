@@ -5,9 +5,10 @@ Hello! I am learning GitHub as part of my journey towards becoming a Data Analys
 ## What I am learning
 
 - SQL
-- Excel
+- Advanced Excel
 - Power BI
 - Tableau
+- MongoDB
 
 ## My goal
 
