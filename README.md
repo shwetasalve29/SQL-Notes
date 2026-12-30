@@ -1,4 +1,4 @@
-# My First GitHub Project
+# My Github
 
 Hello! I am learning GitHub as part of my journey towards becoming a Data Analyst.
 
